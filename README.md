@@ -26,9 +26,14 @@ Rules are cheap, testable and explainable, so they do the work they can do. A mo
 
 A study tutor for engineering students that guides them to the answer instead of giving it. A general chatbot hands a stuck student the finished answer at 11 p.m. and skips the part where the learning happens. Boussole stays inside the professor's course, unlocks hints only after real attempts, and is designed never to hand over the solution to a course exercise.
 
-| Deterministic | AI |
-|:--|:--|
-| Code decides everything that protects learning: whether an attempt is real, whether the answer is right, which hint level is allowed. Answer keys live in a Postgres schema the model's role can't read, and a bad reply becomes a golden case that blocks CI. | The model writes content once, at authoring time: hints, feedback and visuals, all approved by the professor. At run time it only phrases a hint for this attempt or explains a mistake no known misconception matches. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-boussole-dark.svg">
+  <img src="assets/project-boussole-light.svg" width="100%" alt="Diagram of a Boussole turn: an attempt passes an answer check and an effort gate in code. Only when code can't decide does it detour to a model, and every reply passes a validator before the student sees it.">
+</picture>
+
+**Deterministic.** Code decides everything that protects learning: whether an attempt is real, whether the answer is right, which hint level is allowed. Answer keys live in a Postgres schema the model's role can't read, and a bad reply becomes a golden case that blocks CI.
+
+**AI.** The model writes content once, at authoring time: hints, feedback and visuals, all approved by the professor. At run time it only phrases a hint for this attempt or explains a mistake no known misconception matches.
 
 <br>
 
@@ -38,9 +43,14 @@ A study tutor for engineering students that guides them to the answer instead of
 
 Every live tech job in Montréal and Québec, read straight from the companies' own applicant tracking systems rather than from job boards. I built it because I was checking a dozen career pages by hand every week to see what the market actually wanted.
 
-| Deterministic | AI |
-|:--|:--|
-| A daily pipeline reads 51 companies across Greenhouse, Lever, Workable and Workday. Each ATS is three declarative spec files, and adding a company is one line of JSON. Location, seniority and stack come from rules and never call a model. | Once a week, Claude Haiku reads full descriptions and fills in technologies the rules missed, from a fixed canonical list. Results are versioned by prompt hash, so changing the prompt re-enriches automatically. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-jobs-radar-qc-dark.svg">
+  <img src="assets/project-jobs-radar-qc-light.svg" width="100%" alt="Diagram of Jobs Radar QC: a daily rule-based pipeline goes from ATS specs to fetch, extract, store and site with no model. A weekly model pass enriches jobs, gated by a canonical list before reaching the store.">
+</picture>
+
+**Deterministic.** A daily pipeline reads 51 companies across Greenhouse, Lever, Workable and Workday. Each ATS is three declarative spec files, and adding a company is one line of JSON. Location, seniority and stack come from rules and never call a model.
+
+**AI.** Once a week, Claude Haiku reads full descriptions and fills in technologies the rules missed, from a fixed canonical list. Results are versioned by prompt hash, so changing the prompt re-enriches automatically.
 
 <br>
 
@@ -50,9 +60,14 @@ Every live tech job in Montréal and Québec, read straight from the companies' 
 
 A Zettelkasten of 130 software engineering fundamentals: a Systems ladder and an AI ladder, 19 builds, 38 sources, a 28-week program. Every note ships empty on purpose, because recognition isn't knowledge. I fill it in as I learn.
 
-| Deterministic | AI |
-|:--|:--|
-| Each concept opens with *Predict the failure*. Status moves from stub to drafted to explained to tested, and *tested* means you caused the failure yourself. A hook blocks any edit to the sections only you are allowed to write. | Breakpoint, an optional Claude Code layer, acts as an examiner, not an author. It asks closed-book questions, critiques without rewriting, and schedules re-probes of what's fading. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-fundamentals-kasten-dark.svg">
+  <img src="assets/project-fundamentals-kasten-light.svg" width="100%" alt="Diagram of Fundamentals Kasten: each note climbs from stub to drafted, explained and tested, and you write it. An AI examiner below is blocked from the notes by a hook: it asks, never writes.">
+</picture>
+
+**Deterministic.** Each concept opens with *Predict the failure*. Status moves from stub to drafted to explained to tested, and *tested* means you caused the failure yourself. A hook blocks any edit to the sections only you are allowed to write.
+
+**AI.** Breakpoint, an optional Claude Code layer, acts as an examiner, not an author. It asks closed-book questions, critiques without rewriting, and schedules re-probes of what's fading.
 
 <br>
 
