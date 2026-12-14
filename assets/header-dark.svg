@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Hansy Pierre</title>
+  <desc id="desc">Hansy Pierre, software developer in Montréal working on backend systems, data and applied AI. Beneath the name, a small mark of four solid squares, a vertical bar and a single dot (rule-based steps, a gate, then a model), next to the phrase: Deterministic first, AI second.</desc>
+  <style>
+    .sans { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <g class="mono" font-size="22" letter-spacing="2.5" fill="#8B949E">
+    <text x="0" y="30">SOFTWARE DEVELOPER</text>
+    <text x="440" y="30">BACKEND · DATA · APPLIED AI</text>
+    <text x="1200" y="30" text-anchor="end">MONTRÉAL</text>
+  </g>
+  <rect x="0" y="52" width="1200" height="3" fill="#F0F0F0"/>
+  <text class="sans" x="-8" y="222" font-size="158" font-weight="700" letter-spacing="-7" fill="#F0F0F0">Hansy Pierre</text>
+  <rect x="0" y="282" width="1200" height="1" fill="#30363D"/>
+  <g transform="translate(0 322)">
+    <rect x="0"  y="0" width="22" height="22" fill="#F0F0F0"/>
+    <rect x="36" y="0" width="22" height="22" fill="#F0F0F0"/>
+    <rect x="72" y="0" width="22" height="22" fill="#F0F0F0"/>
+    <rect x="108" y="0" width="22" height="22" fill="#F0F0F0"/>
+    <rect x="150" y="-14" width="4" height="50" fill="#F0F0F0"/>
+    <circle cx="186" cy="11" r="11" fill="#F0614D"/>
+  </g>
+  <g class="sans" font-size="44" letter-spacing="-0.8">
+    <text x="440" y="342" fill="#F0F0F0" font-weight="500">Deterministic first,</text>
+    <text x="440" y="392" fill="#8B949E" font-weight="400">AI second.</text>
+  </g>
+</svg>
